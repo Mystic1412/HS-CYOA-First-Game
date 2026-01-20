@@ -26,3 +26,7 @@ button:active{
   font-size: 28px;
   background-color: rgb(209, 195, 116);
 }
+/*Below is animations*/
+#think{
+width: 500px;
+}

@@ -26,3 +26,30 @@ button:active{
   font-size: 28px;
   background-color: rgb(150, 189, 233);
 }
+
+/*Below will be animated images*/
+#bike{
+width: 300px;
+animation: ride 7s infinite linear;
+}
+@keyframes ride {
+  from{transform: translateX(-750px)}
+  to{transform: translateX(950px)}
+}
+#Erde{
+  width: 250px;
+  position: relative;
+  animation: Erde 8s 1 ease-out;
+}
+@keyframes Erde{
+  from{transform: rotate(180deg) translateX(-600px)}
+  to{transform: translateX(0px)}
+}
+#bag{
+  width: 250px;
+  animation: bag 5s 1s infinite alternate;
+  position: relative;
+}
+@keyframes bag{
+100%{transform: rotate(20deg)}
+}

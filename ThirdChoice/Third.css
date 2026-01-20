@@ -1,0 +1,39 @@
+body{
+  background-color: rgb(247, 178, 183);
+}
+h2{
+  font-size: 30px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: rgb(128, 36, 100);
+}
+a{
+  text-decoration: none;
+  color: rgb(154, 218, 255);
+  
+}
+button{
+  font-size: 30px;
+  margin: 5%;
+  background-color: rgb(222, 99, 154);
+  border-radius: 5px;
+  border: 4px;
+  border-style: solid;
+  border-color: rgb(127, 41, 130);
+  width: 300px;
+  height: 80px;
+}
+button:active{
+  font-size: 28px;
+  background-color: rgb(166, 58, 170);
+}
+#hide{
+  color: transparent;
+}
+#hide:hover{
+visibility: visible;
+color: white;
+}
+
+#think{
+width: 500px;
+}
